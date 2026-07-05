@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museo Virtual - Historia de Japón</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+</head>
+<body>
+  <header>
+    <nav class="barra-nav">
+      <div class="logo-sitio">
+        <span class="circulo-sol"></span>
+        Museo Virtual de Japón
+      </div>
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="epocas.html">Épocas</a></li>
+        <li><a href="cultura.html">Cultura</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="hero">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji_from_Lake_Kawaguchi.jpg" alt="Fotografía del Monte Fuji visto desde el lago Kawaguchi">
+    <div class="hero-texto">
+      <h1>Bienvenido al Museo Virtual de Japón</h1>
+      <p>Un recorrido interactivo por la historia, cultura y tradiciones del país del sol naciente</p>
+    </div>
+  </div>
+  <section class="franja-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Explora la historia de Japón</h2>
+      <div class="linea-decorativa"></div>
+      <p style="max-width:750px; margin:0 auto 20px auto; text-align:center;">
+        Este museo virtual reúne cuatro grandes periodos de la historia japonesa,
+        desde sus orígenes antiguos hasta el Japón moderno que conocemos hoy.
+        Recorre cada sala, participa en las actividades interactivas y descubre
+        cómo esta nación construyó una de las culturas más fascinantes del mundo.
+      </p>
+    </div>
+  </section>
+  <section>
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Las 4 salas del museo</h2>
+      <div class="linea-decorativa"></div>
+      <div class="rejilla-tarjetas">
+        <div class="tarjeta">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dogu-Jomon.jpg" alt="Figura de cerámica (dogū) del periodo Jomon">
+          <div class="tarjeta-contenido">
+            <h3>Periodo Antiguo</h3>
+            <p>Jōmon - Nara (hasta el año 794). Los orígenes de Japón y sus primeras cortes imperiales.</p>
+            <a href="epocas.html#antiguo" class="enlace-detalle">Ver sala &rarr;</a>
+          </div>
+        </div>
+        <div class="tarjeta">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Genji_emaki_01003_001.jpg" alt="Pintura del rollo ilustrado del Cuento de Genji, periodo Heian">
+          <div class="tarjeta-contenido">
+            <h3>Periodo Heian</h3>
+            <p>794 - 1185. Época dorada de la cultura cortesana, la literatura y el arte clásico.</p>
+            <a href="epocas.html#heian" class="enlace-detalle">Ver sala &rarr;</a>
+          </div>
+        </div>
+        <div class="tarjeta">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Samurai_armor.jpg" alt="Armadura samurái tradicional">
+          <div class="tarjeta-contenido">
+            <h3>Periodo Feudal</h3>
+            <p>1185 - 1868. La era de los samuráis, los shogunatos y el Japón de Edo.</p>
+            <a href="epocas.html#feudal" class="enlace-detalle">Ver sala &rarr;</a>
+          </div>
+        </div>
+        <div class="tarjeta">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-skyline.jpg" alt="Skyline moderno de Tokio">
+          <div class="tarjeta-contenido">
+            <h3>Periodo Moderno</h3>
+            <p>1868 - actualidad. La era Meiji, la industrialización y el Japón contemporáneo.</p>
+            <a href="epocas.html#moderno" class="enlace-detalle">Ver sala &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="franja-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Un vistazo a la galería</h2>
+      <p class="subtitulo-seccion">Desliza las imágenes o usa las flechas para navegar</p>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima_Gate.jpg" alt="Torii del santuario de Itsukushima sobre el agua">
+              <figcaption>Torii - Puerta sagrada de los santuarios sintoístas</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Himeji_castle.JPG" alt="Castillo de Himeji, Japón">
+              <figcaption>Castillo japonés del periodo feudal</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Cherry_Blossom.jpg" alt="Flores de cerezo (sakura) en Japón">
+              <figcaption>Sakura - Flor de cerezo, símbolo de Japón</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+      <p class="centrado">
+        <a href="galeria.html" class="boton">Ver galería completa</a>
+      </p>
+    </div>
+  </section>
+  <footer>
+    <p>Museo Virtual de Japón &mdash; Proyecto final de Programación Web</p>
+    <p id="contador-visitas" class="contador-visitas">Visitas al museo: 0</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script>
+    const swiperInicio = new Swiper('.swiper', {
+      loop: true,
+      autoplay: {
+        delay: 4000,
+      },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      },
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

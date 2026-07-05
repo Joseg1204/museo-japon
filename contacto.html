@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Museo Virtual de Japón</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="barra-nav">
+      <div class="logo-sitio">
+        <span class="circulo-sol"></span>
+        Museo Virtual de Japón
+      </div>
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="epocas.html">Épocas</a></li>
+        <li><a href="cultura.html">Cultura</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Libro de Visitas</h2>
+      <div class="linea-decorativa"></div>
+      <p class="subtitulo-seccion">
+        Déjanos tu comentario sobre tu visita al Museo Virtual de Japón
+      </p>
+      <form id="form-contacto" class="formulario">
+        <div class="fila-doble">
+          <div class="campo-formulario">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Jose samaniego" required minlength="3">
+          </div>
+          <div class="campo-formulario">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+          </div>
+        </div>
+        <div class="campo-formulario">
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" name="edad" min="5" max="110" placeholder="Ej. 21">
+        </div>
+        <div class="campo-formulario">
+          <label for="epocaFavorita">¿Cuál época te gustó más?</label>
+          <select id="epocaFavorita" name="epocaFavorita">
+            <option value="antiguo">Periodo Antiguo</option>
+            <option value="heian">Periodo Heian</option>
+            <option value="feudal">Periodo Feudal</option>
+            <option value="moderno">Periodo Moderno</option>
+          </select>
+        </div>
+        <div class="campo-formulario">
+          <label>¿Qué salas visitaste?</label>
+          <label style="font-weight:normal;">
+            <input type="checkbox" name="salas" value="epocas"> Épocas Históricas
+          </label>
+          <label style="font-weight:normal;">
+            <input type="checkbox" name="salas" value="cultura"> Cultura y Tradiciones
+          </label>
+          <label style="font-weight:normal;">
+            <input type="checkbox" name="salas" value="galeria"> Galería
+          </label>
+        </div>
+        <div class="campo-formulario">
+          <label for="comentario">Comentario</label>
+          <textarea id="comentario" name="comentario" rows="4" placeholder="Cuéntanos qué te pareció el museo..." required maxlength="300"></textarea>
+        </div>
+        <div class="centrado">
+          <button type="submit" class="boton">Enviar comentario</button>
+        </div>
+        <p id="mensaje-formulario"></p>
+      </form>
+    </div>
+  </section>
+  <footer>
+    <p>Museo Virtual de Japón &mdash; Proyecto final de Programación Web</p>
+    <p id="contador-visitas" class="contador-visitas">Visitas al museo: 0</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/formulario.js"></script>
+</body>
+</html>

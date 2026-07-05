@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería - Museo Virtual de Japón</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+</head>
+<body>
+  <header>
+    <nav class="barra-nav">
+      <div class="logo-sitio">
+        <span class="circulo-sol"></span>
+        Museo Virtual de Japón
+      </div>
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="epocas.html">Épocas</a></li>
+        <li><a href="cultura.html">Cultura</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Galería del Museo</h2>
+      <div class="linea-decorativa"></div>
+      <p class="subtitulo-seccion">
+        Recorre imágenes representativas de la historia y cultura japonesa
+      </p>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima_Gate.jpg" alt="Torii del santuario de Itsukushima sobre el agua">
+              <figcaption>Torii - Puerta sagrada de entrada a los santuarios sintoístas</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Himeji_castle.JPG" alt="Castillo de Himeji, Japón">
+              <figcaption>Castillo japonés, símbolo del poder feudal</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Cherry_Blossom.jpg" alt="Flores de cerezo (sakura) en Japón">
+              <figcaption>Sakura - Flor de cerezo, símbolo de la primavera japonesa</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Samurai_armor.jpg" alt="Armadura samurái tradicional">
+              <figcaption>Kabuto - Casco tradicional de los samuráis</figcaption>
+            </figure>
+          </div>
+          <div class="swiper-slide">
+            <figure>
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-skyline.jpg" alt="Skyline moderno de Tokio">
+              <figcaption>El Japón moderno: tecnología y tradición conviven</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>Museo Virtual de Japón &mdash; Proyecto final de Programación Web</p>
+    <p id="contador-visitas" class="contador-visitas">Visitas al museo: 0</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <script>
+    const swiperGaleria = new Swiper('.swiper', {
+      loop: true,
+      autoplay: {
+        delay: 3500,
+      },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      },
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cultura y Tradiciones - Museo Virtual de Japón</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="barra-nav">
+      <div class="logo-sitio">
+        <span class="circulo-sol"></span>
+        Museo Virtual de Japón
+      </div>
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="epocas.html">Épocas</a></li>
+        <li><a href="cultura.html">Cultura</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Cultura y Tradiciones de Japón</h2>
+      <div class="linea-decorativa"></div>
+      <p style="max-width:750px; margin:0 auto 30px auto; text-align:center;">
+        Más allá de su historia política, Japón es reconocido por una cultura
+        rica en tradiciones, símbolos y arte que se mantienen vivos hasta hoy.
+      </p>
+      <div class="rejilla-tarjetas" style="margin-bottom:40px;">
+        <div class="tarjeta">
+          <div class="tarjeta-contenido">
+            <h3>El Sintoísmo y los Torii</h3>
+            <p>
+              Las puertas torii marcan la entrada a los santuarios sintoístas y
+              simbolizan el paso del mundo cotidiano al mundo sagrado.
+            </p>
+          </div>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-contenido">
+            <h3>El Sakura</h3>
+            <p>
+              La floración del cerezo representa la belleza efímera de la vida
+              y es celebrada cada primavera durante el Hanami.
+            </p>
+          </div>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-contenido">
+            <h3>El Código Bushido</h3>
+            <p>
+              El "camino del guerrero" regía la conducta de los samuráis:
+              honor, lealtad y disciplina por encima de todo.
+            </p>
+          </div>
+        </div>
+      </div>
+      <h3 class="titulo-seccion" style="font-size:1.4rem;">Ubica Japón en el mapa</h3>
+      <div class="contenedor-iframe">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=128.0%2C30.0%2C146.0%2C46.0&layer=mapnik"
+          title="Mapa de Japón"
+          loading="lazy">
+        </iframe>
+      </div>
+      <p class="centrado">
+        <a href="https://www.openstreetmap.org/#map=5/36.5/138.0" target="_blank" rel="noopener">
+          Ver mapa completo en OpenStreetMap &rarr;
+        </a>
+      </p>
+    </div>
+  </section>
+  <section class="franja-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Actividad: El Sol Naciente</h2>
+      <div class="linea-decorativa"></div>
+      <p class="subtitulo-seccion">
+        Haz clic alrededor del círculo para dibujar los rayos del sol, tal como
+        aparece en la bandera de Japón (Nisshoki).
+      </p>
+      <div class="contenedor-canvas">
+        <canvas id="lienzoJapon" width="500" height="360">
+          Tu navegador no soporta Canvas.
+        </canvas>
+        <div class="controles-canvas">
+          <label for="colorRayo">Color del rayo:</label>
+          <input type="color" id="colorRayo" value="#8B1E2B">
+          <button id="btn-dibujar-circulo" class="boton boton-secundario">Redibujar círculo</button>
+          <button id="btn-limpiar-canvas" class="boton">Limpiar lienzo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>Museo Virtual de Japón &mdash; Proyecto final de Programación Web</p>
+    <p id="contador-visitas" class="contador-visitas">Visitas al museo: 0</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/canvas.js"></script>
+</body>
+</html>
